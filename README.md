@@ -81,6 +81,9 @@ g++ reportexpense.cpp -o reportexpense
 ## Sample Output
 
 ![Program Output](image/Output Image.png)
+
+---
+
 ## Limitations
 
 * Console-based interface only
